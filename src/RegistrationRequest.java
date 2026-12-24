@@ -4,8 +4,8 @@ public class RegistrationRequest {
     private long requestTime;
 
     public RegistrationRequest(int studentId, String courseCode, long requestTime) { // Yeni istek üretilirken değerleri tek seferde ataması için constructor ile kullandım.
-        this
-        this.studentId = studentId; .courseCode = courseCode;
+        this.courseCode = courseCode;
+        this.studentId = studentId;
         this.requestTime = requestTime;
     }
     // Dış sınıfların alanları doğrudan okuması için getter metotunu kullamdım.
