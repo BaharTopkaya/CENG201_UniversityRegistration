@@ -52,5 +52,12 @@ public class Task4Test {
         for (int i = 0; i < sorted.size(); i++) {
             System.out.println((i + 1) + ". " + sorted.get(i));
         }
+        System.out.println("\n--- Summary ---"); //Systemstats ilgilendiren kısım
+        SystemStats.printSummary(
+                system.getStudentList(),
+                null,
+                null,
+                addedStudents
+        );
     }
 }
